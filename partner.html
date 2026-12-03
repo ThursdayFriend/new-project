@@ -183,6 +183,10 @@
     .final{ padding:30px; }
     .final .cta-row{ grid-template-columns:1fr 1fr 1fr; }
   }
+  @media (min-width:780px){
+    .card-grid{ grid-template-columns:repeat(3,1fr); gap:12px; }
+    .icard{ flex-direction:column; gap:11px; padding:18px 17px; }
+  }
   @media (max-width:430px){
     .hero h1{ font-size:25px; }
     .hero p.sub{ font-size:13.5px; }
